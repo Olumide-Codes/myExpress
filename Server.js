@@ -20,24 +20,6 @@ const product = [
     'cost': 'N250',
   },
 ];
- 
-//random password generator
-const PwordGen=(number)=>{
-  const alpha = 'AaBbCcDdEeFfGgHhIi'
-  const char ='£¢@§#$&£€¥^{}§∆π'
-  const num= Math.floor(Math.random()*10);
-  const num1= Math.floor(Math.random()*10);
-  const num2= Math.floor(Math.random()*10);
-  const num3= Math.floor(Math.random()*10);
-  const num4= Math.floor(Math.random()*10);
-  const num5= Math.floor(Math.random()*10);
-  const num6= Math.floor(Math.random()*10);
-  const num7= Math.floor(Math.random()*10);
-  const num8= Math.floor(Math.random()*10);
-  const pword = `${num4}${alpha[num7]}${num2}${char[num3]}${num}${alpha[num1]}${num2}${char[num5]}${num}${alpha[num4]}${num6}${char[num8]}${num}${alpha[num]}${num7}${char[num8]}${num4}${alpha[num7]}${num2}${char[num3]}${num}${alpha[num1]}${num2}${char[num5]}${num2}${char[num5]}${num}${alpha[num4]}${num6}${char[num8]}${num}${alpha[num]}${num7}${char[num8]}${num4}${alpha[num7]}${num4}${alpha[num7]}${num2}${char[num3]}${num}${alpha[num1]}${num2}${char[num5]}${num2}${char[num3]}${num}${alpha[num1]}`;
-  return pword.slice(0, number);
-};
-console.log(PwordGen(8));
 
 //console.log(Math.floor(Math.random()*10**10));
 //console.log(uuidv4());
